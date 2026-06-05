@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec
+# Build outputs
+dist/
+dist_new/
+build/
+# Extracted files
+*_extracted/
+# IDE
+.vscode/
+.idea/
+# OS
+Thumbs.db
+Desktop.ini
+# Temp images (generated)
+ai_image_*.png
+pasted_image_*.png
+# Logs
+*.log
+# Playwright
+.playwright-mcp/
+# Task files
+task.json
+task.log
+task.html
+# Misc scripts (not part of app)
+decompile.py
+extract_exe.py
+extract_source.py
+extract_v2.py
+find_extracted.py
+full_pipeline.py
+pyinstxtractor.py
+rebuild_source.py
+rebuild_v3.py
+run_extract.py
+search_blocks.py
+search_steps.py
+search_task.py
+check_syntax.py
+check_user_image.py
+analyze_user_image.py
+# Original photo (keep logo version only)
+photo_2026-03-13_06-42-10.jpg
+emerald_authority_og.png
